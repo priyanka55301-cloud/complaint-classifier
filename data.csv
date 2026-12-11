@@ -1,0 +1,57 @@
+text,category
+I was charged twice for my order,Billing
+Money was deducted but payment failed,Billing
+My refund has not been credited,Billing
+The bill amount is wrong,Billing
+Extra charges were added to my invoice,Billing
+I paid but got no receipt,Billing
+Please return my money,Billing
+Wrong amount deducted from my card,Billing
+My order has not arrived,Delivery
+The delivery is very late,Delivery
+Package was delivered to the wrong address,Delivery
+The courier boy did not come,Delivery
+My parcel is missing,Delivery
+Tracking shows delivered but I got nothing,Delivery
+Shipping is taking too long,Delivery
+The delivery person was rude,Delivery
+The product is broken,Product Quality
+I received a damaged item,Product Quality
+The phone stopped working,Product Quality
+Quality of the cloth is very bad,Product Quality
+The item is defective,Product Quality
+The screen has scratches,Product Quality
+The machine makes noise and does not work,Product Quality
+The material is cheap and torn,Product Quality
+I cannot login to my account,Account
+My password reset is not working,Account
+My account has been blocked,Account
+I did not receive the OTP,Account
+Unable to change my email id,Account
+Someone hacked my account,Account
+The app logs me out again and again,Account
+I want to delete my account,Account
+I was billed for a service I never used,Billing
+The refund amount is less than what I paid,Billing
+My payment was taken two times,Billing
+I did not get my money back after cancelling,Billing
+There is a mistake in my bill,Billing
+The discount was not applied to my invoice,Billing
+My package has not reached me yet,Delivery
+The courier has not delivered my order for ten days,Delivery
+Delivery boy never called me,Delivery
+I received someone else's parcel,Delivery
+The order is stuck in transit,Delivery
+Shipment was delayed again and again,Delivery
+The laptop battery is not working properly,Product Quality
+I got a faulty product,Product Quality
+The shoes broke in two days,Product Quality
+The bottle is leaking,Product Quality
+The headphones have no sound,Product Quality
+The product looks different and is of poor quality,Product Quality
+I forgot my password and cannot sign in,Account
+My profile is not opening,Account
+I am not able to update my phone number,Account
+My account got locked after many attempts,Account
+The verification code is not coming,Account
+I want to deactivate my profile,Account
