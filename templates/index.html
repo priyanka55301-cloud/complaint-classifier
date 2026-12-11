@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complaint Classifier</title>
+  <style>
+    body { font-family: Arial; background: #eef2f7; text-align: center; padding: 30px; }
+    h1 { color: #1e3a8a; }
+    textarea { width: 90%; max-width: 500px; padding: 10px; font-size: 16px; }
+    button { padding: 10px 30px; background: #2563eb; color: white; border: 0; border-radius: 6px; font-size: 16px; cursor: pointer; }
+    h2 { color: #166534; }
+  </style>
+</head>
+<body>
+  <h1>Customer Complaint Classifier</h1>
+  <form method="POST">
+    <textarea name="complaint" rows="5" placeholder="Write your complaint in English..." required>{{ complaint }}</textarea><br><br>
+    <button type="submit">Check Category</button>
+  </form>
+  {% if result %}
+    <h2>Category: {{ result }}</h2>
+    <p>Confidence: {{ confidence }}%</p>
+  {% endif %}
+</body>
+</html>
